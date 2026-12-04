@@ -1,0 +1,5 @@
+2026-05-11T08:31:10Z service=db level=ERROR event=connection_lost latency_ms=1220
+2026-05-11T08:31:11Z service=api level=WARN event=retry latency_ms=610
+2026-05-11T08:31:15Z service=db level=INFO event=reconnect latency_ms=90
+2026-05-11T08:32:01Z service=cache level=INFO event=hit latency_ms=14
+2026-05-11T08:32:25Z service=api level=ERROR event=bad_gateway latency_ms=850

@@ -1,0 +1,3 @@
+An inverted index maps a token to the documents in which it appears. This structure is the opposite of a document-to-token list. It allows a search program to find candidate documents without scanning every file for every query.
+
+A ranking function assigns a score to each candidate document. Term frequency, document frequency, document length, and query coverage are simple signals that can improve result order.

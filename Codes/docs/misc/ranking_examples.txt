@@ -1,0 +1,3 @@
+Consider the query: memory leak sanitizer. A document that contains memory many times but never mentions sanitizer may be relevant, but a document that contains all three terms in a debugging context is probably better.
+
+Ranking is not just matching. It is a set of assumptions about relevance. A report should describe those assumptions, especially when the first result is surprising.

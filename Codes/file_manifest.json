@@ -1,0 +1,197 @@
+[
+  {
+    "path": "README_INPUT_FILES.txt",
+    "size_bytes": 917,
+    "sha256": "1f8b77b9d3f91bb3faf39cdc8e66c47da34530fad6e5836d5ec9c01bc7c6b3c8"
+  },
+  {
+    "path": "docs/data/csv_edge_cases.log",
+    "size_bytes": 343,
+    "sha256": "63dbc1a8bc8a61bb475ac78a0ce3cdc1fe2fd485b08a07d4a2575eff9fbe2c68"
+  },
+  {
+    "path": "docs/data/jsonl_streaming.md",
+    "size_bytes": 382,
+    "sha256": "26158644f348d12145dbf3a902818e57b672aa71797e831ffac990152fd3fe1b"
+  },
+  {
+    "path": "docs/data/sensor_contract.txt",
+    "size_bytes": 409,
+    "sha256": "e37b9ee0d4b262c34577ea64cc1ebea372162945ee747c73f8de37da95f596dc"
+  },
+  {
+    "path": "docs/data/validation_rules.txt",
+    "size_bytes": 354,
+    "sha256": "a6c10b74635082fdf58c848152a4a9380e871f2122a1eda0c213743078df8918"
+  },
+  {
+    "path": "docs/debugging/build_flags.log",
+    "size_bytes": 349,
+    "sha256": "9161a6bdc0e4e9730a86c3280d44ad97f62bd519de2da94a45ae270ba95c3d3c"
+  },
+  {
+    "path": "docs/debugging/gcc_warnings.txt",
+    "size_bytes": 444,
+    "sha256": "4f7853621691530a0fc5e81b5f21af50305535fbb6baa3ac4645a876e7435488"
+  },
+  {
+    "path": "docs/debugging/gdb_crash_notes.md",
+    "size_bytes": 449,
+    "sha256": "23cf0b2a4d55884c0471ab41cd0a4247514cfe41a69b3fa1de36c790e164de68"
+  },
+  {
+    "path": "docs/debugging/sanitizer_memory.txt",
+    "size_bytes": 389,
+    "sha256": "ddde508514a0ff096d8ad4a6073c471619aa0074037c780b069ce0d5379e7108"
+  },
+  {
+    "path": "docs/hardware/assembly_notes.txt",
+    "size_bytes": 405,
+    "sha256": "e602ecdd21df77821f1a32dc8eefcc0eace416c1ec09e3d1d888b84238b3d828"
+  },
+  {
+    "path": "docs/hardware/storage_latency.md",
+    "size_bytes": 373,
+    "sha256": "e398f66aa9ef552345bc6efe031fe1de08df56b4e5991498be29db5176687dc2"
+  },
+  {
+    "path": "docs/hardware/thermal_readings.log",
+    "size_bytes": 292,
+    "sha256": "de3af35359e43bcdc10104bce08485ba82a96652fd79c17f108de62689be60e7"
+  },
+  {
+    "path": "docs/misc/course_faq.txt",
+    "size_bytes": 362,
+    "sha256": "7c33b4fb553941aed80b384d290eac2b88459a8f288c62dd3692caa9e48dd58f"
+  },
+  {
+    "path": "docs/misc/project_guidance.md",
+    "size_bytes": 426,
+    "sha256": "6adfeb91d76971f79b20fa85d97b5e12a8ab11c98b69e3eb829d39a29af64baf"
+  },
+  {
+    "path": "docs/misc/ranking_examples.txt",
+    "size_bytes": 387,
+    "sha256": "5a69ebddf111843463583feab6c70fa6533ee4fa7767dff73fe23d8de50dac86"
+  },
+  {
+    "path": "docs/misc/search_engine_background.txt",
+    "size_bytes": 415,
+    "sha256": "dd4b9cdbc4b7fdb4481502f0f6d093de3b2297cc5176e54dfe483c56c65b44cb"
+  },
+  {
+    "path": "docs/network/http_cache_notes.txt",
+    "size_bytes": 373,
+    "sha256": "d603e59836905779267c598e0b52ba79f4f660390539015540ede09764a9d040"
+  },
+  {
+    "path": "docs/network/packet_trace.log",
+    "size_bytes": 412,
+    "sha256": "86812a1979fce188f058b6a3009126832a950ee2a55883208a6281c5c34957b0"
+  },
+  {
+    "path": "docs/network/socket_timeout.md",
+    "size_bytes": 406,
+    "sha256": "3b3ca504e642d25b243b9262c2ba7ffbd9ab782216a4672e692f3e45610bb34f"
+  },
+  {
+    "path": "docs/network/tcp_streams.txt",
+    "size_bytes": 386,
+    "sha256": "9dd584f5f29eb302ef2819615e0e2ff9a0e91a07640e8555a1bd4d1a412cd63a"
+  },
+  {
+    "path": "docs/non_target/draft.tmp",
+    "size_bytes": 66,
+    "sha256": "a5165df100bb758f9b235bc7c26e2730620b94c47b743f7665c86c42e3082f48"
+  },
+  {
+    "path": "docs/non_target/ignore_table.csv",
+    "size_bytes": 133,
+    "sha256": "e8cbf53695a36d14df13ff42c6e50cb287a1bec240bb218cb6705c04cd40bd24"
+  },
+  {
+    "path": "docs/non_target/random_blob.dat",
+    "size_bytes": 51,
+    "sha256": "c1f3e21b0d2b412b3868e783a41127badc234b43bd351fde79f3ff3cdfce6e6e"
+  },
+  {
+    "path": "docs/security/auth_audit.log",
+    "size_bytes": 338,
+    "sha256": "cce8612bf2689db780421db9fcc7fc4952e6c23a278696639370c6adcffc189c"
+  },
+  {
+    "path": "docs/security/backup_policy.md",
+    "size_bytes": 408,
+    "sha256": "22a521d19e5f0c00f84980179576b5514c0d12ce7c0f23425664959851857734"
+  },
+  {
+    "path": "docs/security/hash_checksum.txt",
+    "size_bytes": 338,
+    "sha256": "b739550e27c09b018b64b0370d92708cdbd7faa490403d99bac053704c8c460a"
+  },
+  {
+    "path": "docs/special/empty_note.txt",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "docs/special/mixed_case_punctuation.txt",
+    "size_bytes": 428,
+    "sha256": "88125069667047045bde94a6f192e20ff1749e5a31c7eb40b138630c2d1ccaab"
+  },
+  {
+    "path": "docs/special/short_words.txt",
+    "size_bytes": 196,
+    "sha256": "8b0f45cc68cc8900b77186a649fd7149646f5dcaa26d6e0485bc331a530be0ee"
+  },
+  {
+    "path": "docs/special/unicode_persian_note.md",
+    "size_bytes": 515,
+    "sha256": "ba4bf25d0eeebc2b091ef0f1752b9d6cc4fdc61147766917e15f1573621d5d6e"
+  },
+  {
+    "path": "docs/systems/boot_baseline.txt",
+    "size_bytes": 462,
+    "sha256": "afa2f5aca368744993aa886458b9ac4313affa8b05c670e84561802fea324926"
+  },
+  {
+    "path": "docs/systems/package_update_notes.txt",
+    "size_bytes": 401,
+    "sha256": "b28fb1f214a9fdad035031c9dc83fca7ed2a9b1d8903923ea11f07079e3d10f4"
+  },
+  {
+    "path": "docs/systems/permissions_case.md",
+    "size_bytes": 557,
+    "sha256": "11529a941c3e14a3d6a771a499fd623f2a5481d8b3be5e685f2dab39de57bf94"
+  },
+  {
+    "path": "docs/systems/process_monitoring.log",
+    "size_bytes": 503,
+    "sha256": "586081bd93243550901411817c50e5fe2d4d0535813e68806c3d851f47d8cc20"
+  },
+  {
+    "path": "docs/unix/awk_sed_grep.md",
+    "size_bytes": 382,
+    "sha256": "6003ccae5d5cf6dc0871fcc5768e8444ff600f84085e169c5d2580e0a035f05c"
+  },
+  {
+    "path": "docs/unix/failed_service.log",
+    "size_bytes": 374,
+    "sha256": "cfa98265f48b7add0d536ec2b906ab12c6b2dd651d573f87bbb7551dadc545d0"
+  },
+  {
+    "path": "docs/unix/log_pipeline.txt",
+    "size_bytes": 444,
+    "sha256": "7a3471bf906a14fada3da03859f991295fb316edec61e28a9658d193cf5840d5"
+  },
+  {
+    "path": "docs/unix/regex_notes.txt",
+    "size_bytes": 426,
+    "sha256": "2bb90f718d73c726ea213fe0c3ed862db752694763560a744640b95e28b55046"
+  },
+  {
+    "path": "sample_queries.txt",
+    "size_bytes": 195,
+    "sha256": "800f84d7058fc0896f32ec1036423b41a2bb65f90468590c5e7f7eb48d603b37"
+  }
+]

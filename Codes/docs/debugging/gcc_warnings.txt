@@ -1,0 +1,3 @@
+Compiler warnings are early evidence. A signed and unsigned comparison may look harmless in a small program, but it can turn into an incorrect boundary check. A missing return value may work in one build and fail in another.
+
+Using strict flags such as -Wall and -Wextra does not make the program correct by itself. It only forces the programmer to look at suspicious code. Treating warnings as errors is useful when the goal is a clean build.

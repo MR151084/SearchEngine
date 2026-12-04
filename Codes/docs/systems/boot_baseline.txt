@@ -1,0 +1,3 @@
+A system baseline records the observable state of a machine before a change is made. Useful fields include kernel version, distribution release, CPU model, memory size, disk layout, network interfaces, and installed compiler versions.
+
+Boot analysis usually begins with timestamps and service durations. A slow service is not always a bug; it may be waiting for a network device, a mount point, or a timeout. A good report distinguishes evidence from guesswork.

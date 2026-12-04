@@ -1,0 +1,3 @@
+Search, search, SEARCH! Tokenization decides whether these are the same token. Punctuation also matters: socket-timeout, socket_timeout, and socket timeout may become two tokens, one token, or three tokens depending on the rules.
+
+Version strings such as Python3.12, gcc-13, and UTF-8 are useful test cases. A simple tokenizer may split them, normalize them, or keep only parts of them. The important point is to be consistent.

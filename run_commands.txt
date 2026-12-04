@@ -1,0 +1,29 @@
+=== Index ===
+python3 search_engine.py index --docs docs --out index_dir
+
+
+
+=== Queries ===
+Format:
+python3 search_engine.py query --index index_dir --q "Q" --top 5
+python3 search_engine.py query --index index_dir --q "Q"
+
+commands run:
+python3 search_engine.py query --index index_dir --q "memory and leak" --top 5
+python3 search_engine.py query --index index_dir --q "memory not memory" --top 5
+python3 search_engine.py query --index index_dir --q "python" --top 5
+python3 search_engine.py query --index index_dir --q "python3.12" --top 5
+
+
+
+=== Batch ===
+python3 search_engine.py batch --index index_dir --queries sample_queries.txt --out batch_results.json --top 7
+
+
+
+=== Bench Mark ===
+python3 search_engine.py benchmark --index index_dir --queries sample_queries.txt --top 7
+
+
+
+Note: top is optional for all of the commands

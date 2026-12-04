@@ -1,0 +1,6 @@
+command=gcc -std=c11 -g -O0 -Wall -Wextra -Werror main.c -o main
+result=failed warning=unused-variable file=main.c line=17
+command=gcc -std=c11 -g -O0 -Wall -Wextra -Werror main.c -o main
+result=passed warning=none file=main.c line=0
+command=gcc -std=c11 -g -fsanitize=address parser.c -o parser_asan
+result=passed warning=none file=parser.c line=0

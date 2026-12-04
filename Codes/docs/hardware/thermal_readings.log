@@ -1,0 +1,4 @@
+time=2026-05-15T10:00:00Z sensor=cpu_temp value=42.1 unit=C fan_rpm=1180
+time=2026-05-15T10:01:00Z sensor=cpu_temp value=44.8 unit=C fan_rpm=1260
+time=2026-05-15T10:02:00Z sensor=cpu_temp value=51.3 unit=C fan_rpm=1900
+time=2026-05-15T10:03:00Z sensor=cpu_temp value=49.9 unit=C fan_rpm=1750

@@ -1,0 +1,3 @@
+A data contract says which fields are required, which types are valid, which units are accepted, and how timestamps are represented. Without a contract, a cleaning script becomes a collection of guesses.
+
+For a small sensor dataset, the contract might say that temperature is stored in Celsius, humidity is stored in percent, voltage is stored in volts, and timestamps are ISO-like UTC strings ending with Z.

@@ -1,0 +1,3 @@
+Regular expressions are useful for describing text patterns, but they can become fragile if they try to solve numeric problems as text problems. For example, comparing latency_ms >= 500 is clearer in awk or Python than in a long regular expression.
+
+A regex for a timestamp is a contract. Accepting many date separators may be reasonable, but only if the program normalizes all accepted forms into one standard output format.

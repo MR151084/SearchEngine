@@ -1,0 +1,3 @@
+Package updates can change behavior in subtle ways. A compiler upgrade may introduce a new warning. A Python minor version may change error messages. A tool that was available in one container may be missing on another machine.
+
+For reproducible workshop reports, record the command, the version, and the output that matters. Do not depend on memory when a manifest file can preserve the environment.

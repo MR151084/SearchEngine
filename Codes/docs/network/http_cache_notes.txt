@@ -1,0 +1,3 @@
+HTTP caches reduce latency by reusing previously fetched responses. Correct caching depends on keys, expiration rules, validation headers, and the difference between a cache hit and a stale entry.
+
+A cache can improve performance while also hiding changes. Monitoring cache hit rate, miss rate, and average response time helps explain whether a change improved the system.

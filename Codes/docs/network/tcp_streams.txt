@@ -1,0 +1,3 @@
+TCP is a stream protocol. The receiver may observe half a JSON object, one JSON object, or several JSON objects in a single recv call. A robust protocol defines message boundaries.
+
+A common simple boundary is a newline after each JSON object. The receiver accumulates bytes in a buffer and splits complete lines. The remaining partial line stays in the buffer until more data arrives.

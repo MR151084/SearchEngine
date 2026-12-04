@@ -1,0 +1,49 @@
+{
+    "processed_files": 33,
+    "skipped_files": 1,
+    "total_tokens": 1958,
+    "unique_tokens": 834,
+    "build_time": 0.017773,
+    "top_tokens": [
+        [
+            "the",
+            73
+        ],
+        [
+            "is",
+            44
+        ],
+        [
+            "and",
+            43
+        ],
+        [
+            "may",
+            21
+        ],
+        [
+            "in",
+            20
+        ],
+        [
+            "it",
+            17
+        ],
+        [
+            "event",
+            17
+        ],
+        [
+            "can",
+            17
+        ],
+        [
+            "not",
+            17
+        ],
+        [
+            "are",
+            16
+        ]
+    ]
+}

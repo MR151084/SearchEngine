@@ -1,0 +1,3 @@
+Computer assembly requires attention to power connectors, memory seating, storage cables, airflow, and electrostatic discharge precautions. A system that powers on may still be unstable if cooling is poor or storage is misconfigured.
+
+Hardware reports should separate observation from recommendation. A noisy fan, a loose SATA cable, and a missing standoff are different problems with different evidence.

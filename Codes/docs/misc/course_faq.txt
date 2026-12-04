@@ -1,0 +1,3 @@
+A workshop report should contain commands, outputs, analysis, and a short conclusion. Screenshots alone are weak evidence because they are difficult to reproduce and search.
+
+A final project should not be a large copy of class exercises. It should combine skills in a new problem, introduce at least one design decision, and produce output that can be defended.

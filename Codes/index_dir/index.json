@@ -1,0 +1,7474 @@
+{
+    "jsonl": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "streaming": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "stores": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "one": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "json": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 4,
+            "line": 0
+        }
+    },
+    "object": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 3,
+            "line": 0
+        }
+    },
+    "per": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "line": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 3,
+            "line": 2
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/debugging/build_flags.log": {
+            "freq": 3,
+            "line": 1
+        }
+    },
+    "it": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/data/validation_rules.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/security/hash_checksum.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "is": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 3,
+            "line": 2
+        },
+        "docs/data/sensor_contract.txt": {
+            "freq": 3,
+            "line": 2
+        },
+        "docs/data/validation_rules.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/security/backup_policy.md": {
+            "freq": 3,
+            "line": 2
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 4,
+            "line": 2
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 4,
+            "line": 2
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 4,
+            "line": 0
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 3,
+            "line": 2
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 4,
+            "line": 0
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "practical": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "for": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "event": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/network/packet_trace.log": {
+            "freq": 6,
+            "line": 0
+        },
+        "docs/systems/process_monitoring.log": {
+            "freq": 5,
+            "line": 0
+        },
+        "docs/unix/failed_service.log": {
+            "freq": 5,
+            "line": 0
+        }
+    },
+    "streams": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "because": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "collector": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/process_monitoring.log": {
+            "freq": 4,
+            "line": 0
+        }
+    },
+    "can": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/security/hash_checksum.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "append": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "record": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "at": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "time": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/thermal_readings.log": {
+            "freq": 4,
+            "line": 0
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "and": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/data/sensor_contract.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/data/validation_rules.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/security/backup_policy.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/network/http_cache_notes.txt": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 2,
+            "line": 4
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "an": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "analyzer": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "process": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "the": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 3,
+            "line": 2
+        },
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/data/validation_rules.txt": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/security/hash_checksum.txt": {
+            "freq": 4,
+            "line": 0
+        },
+        "docs/security/backup_policy.md": {
+            "freq": 3,
+            "line": 2
+        },
+        "docs/network/http_cache_notes.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 4,
+            "line": 0
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 4,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 7,
+            "line": 2
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 4,
+            "line": 2
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/special/short_words.txt": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 7,
+            "line": 2
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 3,
+            "line": 2
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 6,
+            "line": 0
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 8,
+            "line": 2
+        }
+    },
+    "file": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/security/auth_audit.log": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/build_flags.log": {
+            "freq": 3,
+            "line": 1
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "by": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "newline": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "part": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "of": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/data/validation_rules.txt": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 3,
+            "line": 2
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "message": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 2,
+            "line": 4
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "boundary": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "this": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "matters": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "when": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "messages": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "are": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/data/sensor_contract.txt": {
+            "freq": 5,
+            "line": 0
+        },
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "transmitted": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "over": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "tcp": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 2,
+            "line": 4
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/network/packet_trace.log": {
+            "freq": 6,
+            "line": 0
+        },
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "byte": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "stream": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "does": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "not": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/security/backup_policy.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 3,
+            "line": 2
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "preserve": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "application-level": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "boundaries": {
+        "docs/data/jsonl_streaming.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "row": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 6,
+            "line": 0
+        }
+    },
+    "status": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 6,
+            "line": 0
+        }
+    },
+    "valid": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "issue": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 6,
+            "line": 0
+        }
+    },
+    "none": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/build_flags.log": {
+            "freq": 2,
+            "line": 3
+        }
+    },
+    "detail": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 6,
+            "line": 0
+        }
+    },
+    "normal-record": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "invalid": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 4,
+            "line": 1
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "missing-field": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "no-unit": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "bad-timestamp": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "slashes-used": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "non-numeric": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 1,
+            "line": 3
+        }
+    },
+    "value": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 1,
+            "line": 3
+        },
+        "docs/data/validation_rules.txt": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/hardware/thermal_readings.log": {
+            "freq": 4,
+            "line": 0
+        }
+    },
+    "high": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 1,
+            "line": 3
+        }
+    },
+    "borderline-threshold": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "out-of-range": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 1,
+            "line": 5
+        }
+    },
+    "humidity": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 1,
+            "line": 5
+        },
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "121": {
+        "docs/data/csv_edge_cases.log": {
+            "freq": 1,
+            "line": 5
+        }
+    },
+    "data": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/network/packet_trace.log": {
+            "freq": 2,
+            "line": 3
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "contract": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "says": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "which": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "fields": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 3,
+            "line": 2
+        }
+    },
+    "required": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "types": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "units": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "accepted": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "how": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "timestamps": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "represented": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "without": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "cleaning": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "script": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "becomes": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "collection": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "guesses": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "small": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "sensor": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/thermal_readings.log": {
+            "freq": 4,
+            "line": 0
+        }
+    },
+    "dataset": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "might": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "say": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "that": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/security/hash_checksum.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "temperature": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "stored": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 3,
+            "line": 2
+        }
+    },
+    "in": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 3,
+            "line": 2
+        },
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 2,
+            "line": 4
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 3,
+            "line": 0
+        }
+    },
+    "celsius": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "percent": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "voltage": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "volts": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "iso-like": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "utc": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "strings": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "ending": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "with": {
+        "docs/data/sensor_contract.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 3,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "validation": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "same": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/security/backup_policy.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "as": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "conversion": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "program": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "may": {
+        "docs/data/validation_rules.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/special/short_words.txt": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "reject": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "unknown": {
+        "docs/data/validation_rules.txt": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "unit": {
+        "docs/data/validation_rules.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/hardware/thermal_readings.log": {
+            "freq": 4,
+            "line": 0
+        }
+    },
+    "or": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "accept": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "normalize": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "both": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "decisions": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "be": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/security/backup_policy.md": {
+            "freq": 3,
+            "line": 4
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "if": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "explicit": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "good": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "invalid_records": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "output": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "includes": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "reason": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "bad": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "timestamp": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "missing": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "field": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "non": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "numeric": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "type": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "out": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "range": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "examples": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "useful": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "reasons": {
+        "docs/data/validation_rules.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "2026-05-14t13": {
+        "docs/security/auth_audit.log": {
+            "freq": 5,
+            "line": 0
+        }
+    },
+    "10": {
+        "docs/security/auth_audit.log": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "00z": {
+        "docs/security/auth_audit.log": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/hardware/thermal_readings.log": {
+            "freq": 4,
+            "line": 0
+        }
+    },
+    "user": {
+        "docs/security/auth_audit.log": {
+            "freq": 5,
+            "line": 0
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "alice": {
+        "docs/security/auth_audit.log": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "action": {
+        "docs/security/auth_audit.log": {
+            "freq": 5,
+            "line": 0
+        }
+    },
+    "login": {
+        "docs/security/auth_audit.log": {
+            "freq": 4,
+            "line": 0
+        }
+    },
+    "result": {
+        "docs/security/auth_audit.log": {
+            "freq": 5,
+            "line": 0
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/debugging/build_flags.log": {
+            "freq": 3,
+            "line": 1
+        }
+    },
+    "ok": {
+        "docs/security/auth_audit.log": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "ip": {
+        "docs/security/auth_audit.log": {
+            "freq": 4,
+            "line": 0
+        },
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "10.0": {
+        "docs/security/auth_audit.log": {
+            "freq": 4,
+            "line": 0
+        }
+    },
+    "0.4": {
+        "docs/security/auth_audit.log": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "11": {
+        "docs/security/auth_audit.log": {
+            "freq": 2,
+            "line": 1
+        },
+        "docs/network/packet_trace.log": {
+            "freq": 1,
+            "line": 3
+        }
+    },
+    "03z": {
+        "docs/security/auth_audit.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "bob": {
+        "docs/security/auth_audit.log": {
+            "freq": 3,
+            "line": 1
+        }
+    },
+    "fail": {
+        "docs/security/auth_audit.log": {
+            "freq": 3,
+            "line": 1
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "0.8": {
+        "docs/security/auth_audit.log": {
+            "freq": 3,
+            "line": 1
+        }
+    },
+    "50z": {
+        "docs/security/auth_audit.log": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "12": {
+        "docs/security/auth_audit.log": {
+            "freq": 1,
+            "line": 3
+        }
+    },
+    "12z": {
+        "docs/security/auth_audit.log": {
+            "freq": 1,
+            "line": 3
+        },
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "15": {
+        "docs/security/auth_audit.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "read": {
+        "docs/security/auth_audit.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "report.txt": {
+        "docs/security/auth_audit.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "checksum": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "detect": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "accidental": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "corruption": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "cryptographic": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "hash": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "also": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "help": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "identify": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "version": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "neither": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "mechanism": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "explains": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "why": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "changed": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "only": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "provides": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "evidence": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "did": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "project": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "produces": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "many": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "files": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 3,
+            "line": 2
+        },
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "checksums": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "verifying": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "submitted": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "match": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "described": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "report": {
+        "docs/security/hash_checksum.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "backup": {
+        "docs/security/backup_policy.md": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "policy": {
+        "docs/security/backup_policy.md": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "restoration": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "has": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "been": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "tested": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "copying": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "to": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "another": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "directory": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 3,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "recovery": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "plan": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "defines": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "frequency": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "retention": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "integrity": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "checks": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "who": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "responsible": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "restoring": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "system": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "logs": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "indexes": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "generated": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "reports": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "should": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "treated": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "way": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "raw": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "input": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "irreplaceable": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "while": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "derived": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "often": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "regenerated": {
+        "docs/security/backup_policy.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "http": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "caches": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "reduce": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "latency": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "reusing": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "previously": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "fetched": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "responses": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "correct": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "caching": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "depends": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "on": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "keys": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "expiration": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "rules": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "headers": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "difference": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "between": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "cache": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/unix/failed_service.log": {
+            "freq": 1,
+            "line": 3
+        }
+    },
+    "hit": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/unix/failed_service.log": {
+            "freq": 1,
+            "line": 3
+        }
+    },
+    "stale": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "entry": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "improve": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "performance": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "hiding": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "changes": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "monitoring": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "rate": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "miss": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "average": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "response": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "helps": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "explain": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "whether": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "change": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "improved": {
+        "docs/network/http_cache_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "protocol": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "receiver": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "observe": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "half": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "several": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "objects": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "single": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "recv": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "call": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "robust": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "common": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "simple": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "after": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "each": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "accumulates": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "bytes": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/network/packet_trace.log": {
+            "freq": 2,
+            "line": 3
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "buffer": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "splits": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "complete": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "lines": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "remaining": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "partial": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "stays": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "until": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "more": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "arrives": {
+        "docs/network/tcp_streams.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "seq": {
+        "docs/network/packet_trace.log": {
+            "freq": 6,
+            "line": 0
+        }
+    },
+    "1001": {
+        "docs/network/packet_trace.log": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "src": {
+        "docs/network/packet_trace.log": {
+            "freq": 6,
+            "line": 0
+        }
+    },
+    "client": {
+        "docs/network/packet_trace.log": {
+            "freq": 6,
+            "line": 0
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "dst": {
+        "docs/network/packet_trace.log": {
+            "freq": 6,
+            "line": 0
+        }
+    },
+    "server": {
+        "docs/network/packet_trace.log": {
+            "freq": 6,
+            "line": 0
+        },
+        "docs/network/socket_timeout.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "proto": {
+        "docs/network/packet_trace.log": {
+            "freq": 6,
+            "line": 0
+        }
+    },
+    "syn": {
+        "docs/network/packet_trace.log": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "latency_ms": {
+        "docs/network/packet_trace.log": {
+            "freq": 6,
+            "line": 0
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/failed_service.log": {
+            "freq": 5,
+            "line": 0
+        }
+    },
+    "1002": {
+        "docs/network/packet_trace.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "syn_ack": {
+        "docs/network/packet_trace.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "1003": {
+        "docs/network/packet_trace.log": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "ack": {
+        "docs/network/packet_trace.log": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "1004": {
+        "docs/network/packet_trace.log": {
+            "freq": 1,
+            "line": 3
+        }
+    },
+    "158": {
+        "docs/network/packet_trace.log": {
+            "freq": 1,
+            "line": 3
+        }
+    },
+    "1005": {
+        "docs/network/packet_trace.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "642": {
+        "docs/network/packet_trace.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "13": {
+        "docs/network/packet_trace.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "1006": {
+        "docs/network/packet_trace.log": {
+            "freq": 1,
+            "line": 5
+        }
+    },
+    "fin": {
+        "docs/network/packet_trace.log": {
+            "freq": 1,
+            "line": 5
+        }
+    },
+    "socket": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "timeout": {
+        "docs/network/socket_timeout.md": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "always": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "error": {
+        "docs/network/socket_timeout.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 3
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/unix/failed_service.log": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "but": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "state": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "must": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "handled": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "connect": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "listening": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "wait": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "too": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "long": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "stopped": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "sending": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "network": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "code": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "connection": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "refused": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "malformed": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "separately": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "traceback": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "context": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "less": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "than": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 3,
+            "line": 2
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "controlled": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "log": {
+        "docs/network/socket_timeout.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "2026-05-10t09": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 5,
+            "line": 0
+        }
+    },
+    "00": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/hardware/thermal_readings.log": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "host": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 5,
+            "line": 0
+        }
+    },
+    "alpha": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 4,
+            "line": 0
+        }
+    },
+    "service": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 5,
+            "line": 0
+        },
+        "docs/systems/boot_baseline.txt": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/unix/failed_service.log": {
+            "freq": 5,
+            "line": 0
+        }
+    },
+    "level": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 5,
+            "line": 0
+        },
+        "docs/unix/failed_service.log": {
+            "freq": 5,
+            "line": 0
+        }
+    },
+    "info": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/unix/failed_service.log": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "start": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "pid": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 5,
+            "line": 0
+        }
+    },
+    "2190": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 4,
+            "line": 0
+        }
+    },
+    "memory_mb": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 5,
+            "line": 0
+        }
+    },
+    "41": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "01": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 1
+        },
+        "docs/hardware/thermal_readings.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "warn": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 1
+        },
+        "docs/unix/failed_service.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "queue_growth": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "52": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "02": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/thermal_readings.log": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "45z": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "flush": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "49": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "04": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 3
+        }
+    },
+    "10z": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 3
+        },
+        "docs/unix/failed_service.log": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "permission_denied": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 3
+        }
+    },
+    "50": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 3
+        }
+    },
+    "05": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "01z": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/unix/failed_service.log": {
+            "freq": 1,
+            "line": 3
+        }
+    },
+    "beta": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "summary_written": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "2261": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "37": {
+        "docs/systems/process_monitoring.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "baseline": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "records": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "observable": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "machine": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "before": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "made": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "include": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "kernel": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "distribution": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "release": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "cpu": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "model": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "memory": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "size": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "disk": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "layout": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "interfaces": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "installed": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "compiler": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "versions": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "boot": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "analysis": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "usually": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "begins": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "durations": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "slow": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "bug": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "waiting": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "device": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "mount": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "point": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "distinguishes": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "from": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "guesswork": {
+        "docs/systems/boot_baseline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "package": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "updates": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "behavior": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "subtle": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "ways": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "upgrade": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "introduce": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "new": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "warning": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/build_flags.log": {
+            "freq": 3,
+            "line": 1
+        }
+    },
+    "python": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "minor": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "tool": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "was": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "available": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "container": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "reproducible": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "workshop": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "command": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/build_flags.log": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "do": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "depend": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "manifest": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "environment": {
+        "docs/systems/package_update_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "permission": {
+        "docs/systems/permissions_case.md": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "case": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "study": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "attempted": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "write": {
+        "docs/systems/permissions_case.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "into": {
+        "docs/systems/permissions_case.md": {
+            "freq": 2,
+            "line": 2
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "var": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "course-output.txt": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "failed": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/build_flags.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "denied": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "running": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "everything": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "root": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "privileges": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "hides": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "problem": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "safer": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "fix": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "owned": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "current": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "important": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "lesson": {
+        "docs/systems/permissions_case.md": {
+            "freq": 2,
+            "line": 4
+        }
+    },
+    "exact": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "path": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "ownership": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "permissions": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "identity": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "affect": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "reproducibility": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "clean": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "writable": {
+        "docs/systems/permissions_case.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "inverted": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "index": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "maps": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "token": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/special/short_words.txt": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "documents": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "appears": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "structure": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "opposite": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "document-to-token": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "list": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "allows": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "search": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 3,
+            "line": 0
+        },
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "find": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "candidate": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "scanning": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "every": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "query": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "ranking": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "function": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "assigns": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "score": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "document": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 3,
+            "line": 2
+        },
+        "docs/misc/ranking_examples.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "term": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "length": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "coverage": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "signals": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "order": {
+        "docs/misc/search_engine_background.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 3,
+            "line": 4
+        }
+    },
+    "contain": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "commands": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "outputs": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "short": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "conclusion": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "screenshots": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "alone": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "weak": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "they": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "difficult": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "reproduce": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "final": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "large": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "copy": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "class": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "exercises": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "combine": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "skills": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "least": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "design": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "decision": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "produce": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "defended": {
+        "docs/misc/course_faq.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "consider": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "leak": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "sanitizer": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "contains": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "times": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "never": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "mentions": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "relevant": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "all": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "three": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "terms": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "debugging": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "probably": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "better": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "just": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "matching": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "set": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "assumptions": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "about": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "relevance": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "describe": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "those": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "especially": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "first": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "surprising": {
+        "docs/misc/ranking_examples.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "guidance": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "keep": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "core": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "make": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "clear": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "usage": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "concise": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "unfinished": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "demo": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "using": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "artificial": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "intelligence": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "tools": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "understand": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "adapt": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "answer": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "you": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "cannot": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "computed": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "really": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "yours": {
+        "docs/misc/project_guidance.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "یادداشت": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "کوتاه": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "این": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "فایل": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "عمداً": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "چند": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "واژه": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "فارسی": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "دارد": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 3,
+            "line": 2
+        }
+    },
+    "تا": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "مشخص": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "شود": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "برنامه": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "با": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "متن": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "unicode": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "چه": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "رفتاری": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "ممکن": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "است": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "دانشجو": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "تصمیم": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "بگیرد": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "فقط": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "های": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "انگلیسی": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "را": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "پردازش": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "کند،": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "یا": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "هم": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "نگه": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "هر": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "دو": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "می‌تواند": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "قابل": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "قبول": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "باشد،": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "به": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "شرطی": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "که": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "در": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "گزارش": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "توضیح": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "داده": {
+        "docs/special/unicode_persian_note.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "tokenization": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "decides": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "these": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "punctuation": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "socket-timeout": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "socket_timeout": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "become": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "two": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "tokens": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "depending": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "such": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "python3.12": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "gcc-13": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "utf-8": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "test": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "cases": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "tokenizer": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "split": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "them": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 3,
+            "line": 2
+        }
+    },
+    "parts": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "consistent": {
+        "docs/special/mixed_case_punctuation.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "os": {
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "vm": {
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "udp": {
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "results": {
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "removing": {
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "one-letter": {
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "hide": {
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "programming": {
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "language": {
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "keeping": {
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "vocabulary": {
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "noisy": {
+        "docs/special/short_words.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "regular": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "expressions": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "describing": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "text": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "patterns": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "fragile": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "try": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "solve": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "problems": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "example": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "comparing": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "500": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "clearer": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "awk": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "expression": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "regex": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "accepting": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "date": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "separators": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "reasonable": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "normalizes": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "forms": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "standard": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "format": {
+        "docs/unix/regex_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "unix": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "pipeline": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "turn": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "structured": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "summaries": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "grep": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "selection": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "sed": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "substitutions": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "comparisons": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "counting": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "adding": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "double": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "count": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "reliable": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "approach": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "evaluate": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "once": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "then": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "either": {
+        "docs/unix/log_pipeline.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "2026-05-11t08": {
+        "docs/unix/failed_service.log": {
+            "freq": 5,
+            "line": 0
+        }
+    },
+    "31": {
+        "docs/unix/failed_service.log": {
+            "freq": 3,
+            "line": 0
+        }
+    },
+    "db": {
+        "docs/unix/failed_service.log": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "connection_lost": {
+        "docs/unix/failed_service.log": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "1220": {
+        "docs/unix/failed_service.log": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "11z": {
+        "docs/unix/failed_service.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "api": {
+        "docs/unix/failed_service.log": {
+            "freq": 2,
+            "line": 1
+        }
+    },
+    "retry": {
+        "docs/unix/failed_service.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "610": {
+        "docs/unix/failed_service.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "15z": {
+        "docs/unix/failed_service.log": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "reconnect": {
+        "docs/unix/failed_service.log": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "90": {
+        "docs/unix/failed_service.log": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "32": {
+        "docs/unix/failed_service.log": {
+            "freq": 2,
+            "line": 3
+        }
+    },
+    "14": {
+        "docs/unix/failed_service.log": {
+            "freq": 1,
+            "line": 3
+        }
+    },
+    "25z": {
+        "docs/unix/failed_service.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "bad_gateway": {
+        "docs/unix/failed_service.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "850": {
+        "docs/unix/failed_service.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "selects": {
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "edits": {
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "parses": {
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "magic": {
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "replacement": {
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "understanding": {
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "uses": {
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "key": {
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 2,
+            "line": 4
+        }
+    },
+    "columns": {
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 2,
+            "line": 4
+        }
+    },
+    "csv": {
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "parser": {
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "extract": {
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "values": {
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "fixed": {
+        "docs/unix/awk_sed_grep.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "warnings": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "early": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "signed": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "unsigned": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "comparison": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "look": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "harmless": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "incorrect": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "check": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "return": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "work": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "build": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "strict": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "flags": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "wall": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/build_flags.log": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "wextra": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/build_flags.log": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "itself": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "forces": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "programmer": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "suspicious": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "treating": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "errors": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "goal": {
+        "docs/debugging/gcc_warnings.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "addresssanitizer": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "heap": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "overflow": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "use": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "free": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "stack": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "bounds": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "access": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "failing": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "address": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/build_flags.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "trace": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "source": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "location": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "logic": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "merely": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "silence": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "run": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        },
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "instrumented": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "binary": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "again": {
+        "docs/debugging/sanitizer_memory.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "gcc": {
+        "docs/debugging/build_flags.log": {
+            "freq": 3,
+            "line": 0
+        }
+    },
+    "std": {
+        "docs/debugging/build_flags.log": {
+            "freq": 3,
+            "line": 0
+        }
+    },
+    "c11": {
+        "docs/debugging/build_flags.log": {
+            "freq": 3,
+            "line": 0
+        }
+    },
+    "o0": {
+        "docs/debugging/build_flags.log": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "werror": {
+        "docs/debugging/build_flags.log": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "main.c": {
+        "docs/debugging/build_flags.log": {
+            "freq": 4,
+            "line": 0
+        }
+    },
+    "main": {
+        "docs/debugging/build_flags.log": {
+            "freq": 2,
+            "line": 0
+        }
+    },
+    "unused-variable": {
+        "docs/debugging/build_flags.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "17": {
+        "docs/debugging/build_flags.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "passed": {
+        "docs/debugging/build_flags.log": {
+            "freq": 2,
+            "line": 3
+        }
+    },
+    "fsanitize": {
+        "docs/debugging/build_flags.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "parser.c": {
+        "docs/debugging/build_flags.log": {
+            "freq": 2,
+            "line": 4
+        }
+    },
+    "parser_asan": {
+        "docs/debugging/build_flags.log": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "crash": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 3,
+            "line": 0
+        }
+    },
+    "word": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "segmentation": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "fault": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "meaningful": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "reproduced": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "used": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "debugger": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "backtrace": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "explanation": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "breakpoints": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "watchpoints": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "happens": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "later": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "real": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "inspecting": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "pointer": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "dereferencing": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "random": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "print": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "statements": {
+        "docs/debugging/gdb_crash_notes.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "computer": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "assembly": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "requires": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "attention": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "power": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "connectors": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "seating": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "storage": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 2,
+            "line": 0
+        },
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "cables": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "airflow": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "electrostatic": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "discharge": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "precautions": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "powers": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "still": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "unstable": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "cooling": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "poor": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "misconfigured": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "hardware": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "separate": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "observation": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "recommendation": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "fan": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "loose": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "sata": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "cable": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "standoff": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "different": {
+        "docs/hardware/assembly_notes.txt": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "2026-05-15t10": {
+        "docs/hardware/thermal_readings.log": {
+            "freq": 4,
+            "line": 0
+        }
+    },
+    "cpu_temp": {
+        "docs/hardware/thermal_readings.log": {
+            "freq": 4,
+            "line": 0
+        }
+    },
+    "42.1": {
+        "docs/hardware/thermal_readings.log": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "fan_rpm": {
+        "docs/hardware/thermal_readings.log": {
+            "freq": 4,
+            "line": 0
+        }
+    },
+    "1180": {
+        "docs/hardware/thermal_readings.log": {
+            "freq": 1,
+            "line": 0
+        }
+    },
+    "44.8": {
+        "docs/hardware/thermal_readings.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "1260": {
+        "docs/hardware/thermal_readings.log": {
+            "freq": 1,
+            "line": 1
+        }
+    },
+    "51.3": {
+        "docs/hardware/thermal_readings.log": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "1900": {
+        "docs/hardware/thermal_readings.log": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "03": {
+        "docs/hardware/thermal_readings.log": {
+            "freq": 1,
+            "line": 3
+        }
+    },
+    "49.9": {
+        "docs/hardware/thermal_readings.log": {
+            "freq": 1,
+            "line": 3
+        }
+    },
+    "1750": {
+        "docs/hardware/thermal_readings.log": {
+            "freq": 1,
+            "line": 3
+        }
+    },
+    "affects": {
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "processing": {
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "construction": {
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "sequential": {
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "reads": {
+        "docs/hardware/storage_latency.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "behave": {
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "differently": {
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "indexing": {
+        "docs/hardware/storage_latency.md": {
+            "freq": 2,
+            "line": 2
+        }
+    },
+    "scans": {
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "thousands": {
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "limited": {
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "overhead": {
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "rather": {
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 2
+        }
+    },
+    "recording": {
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "total": {
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "elapsed": {
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 4
+        }
+    },
+    "engine": {
+        "docs/hardware/storage_latency.md": {
+            "freq": 1,
+            "line": 4
+        }
+    }
+}

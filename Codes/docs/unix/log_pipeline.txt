@@ -1,0 +1,3 @@
+A Unix text pipeline can turn raw logs into structured summaries. grep is useful for simple selection, sed is useful for substitutions, and awk is useful when the decision depends on fields or numeric comparisons.
+
+Counting invalid lines by adding several grep results can double count a line that has two problems. A more reliable approach is to evaluate each line once and then write either a clean record or an invalid record with a reason.

@@ -1,0 +1,3 @@
+Validation is not the same as conversion. A program may reject an unknown unit, or it may accept the unit and normalize it. Both decisions can be valid if the contract is explicit.
+
+Good invalid_records output includes a reason. Bad timestamp, missing field, non numeric value, unknown sensor type, and out of range value are examples of useful reasons.

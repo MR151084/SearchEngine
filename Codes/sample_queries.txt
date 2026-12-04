@@ -1,0 +1,11 @@
+memory leak sanitizer
+socket timeout stream
+grep awk sed log
+permission denied output directory
+inverted index ranking
+cache latency storage
+jsonl validation timestamp
+checksum packet corruption
+memory or leak
+or
+یادداشت

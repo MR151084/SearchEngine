@@ -1,0 +1,3 @@
+A checksum can detect accidental corruption. A cryptographic hash can also help identify a file version. Neither mechanism explains why the data changed; it only provides evidence that it did.
+
+When a project produces many output files, checksums are useful for verifying that the submitted files match the files described in the report.

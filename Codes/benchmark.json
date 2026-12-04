@@ -1,0 +1,9 @@
+{
+    "documents": 33,
+    "build_time": 0.017773,
+    "query_count": 11,
+    "average_query_time": 0.00032,
+    "average_results": 4.91,
+    "fastest_query": 9.9e-05,
+    "slowest_query": 0.000631
+}

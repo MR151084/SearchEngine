@@ -1,0 +1,6 @@
+row=1 status=valid issue=none detail=normal-record
+row=2 status=invalid issue=missing-field detail=no-unit
+row=3 status=invalid issue=bad-timestamp detail=slashes-used
+row=4 status=invalid issue=non-numeric detail=value=high
+row=5 status=valid issue=none detail=borderline-threshold
+row=6 status=invalid issue=out-of-range detail=humidity=121

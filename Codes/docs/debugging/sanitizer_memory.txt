@@ -1,0 +1,3 @@
+AddressSanitizer can detect memory errors such as heap buffer overflow, use after free, and stack out of bounds access. The report usually contains a failing address, a stack trace, and a source location.
+
+A correct fix changes the ownership or size logic. It should not merely silence the sanitizer. After the fix, run the instrumented binary again and keep the clean output as evidence.

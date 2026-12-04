@@ -1,0 +1,6 @@
+seq=1001 src=client dst=server proto=tcp event=syn latency_ms=8
+seq=1002 src=server dst=client proto=tcp event=syn_ack latency_ms=9
+seq=1003 src=client dst=server proto=tcp event=ack latency_ms=7
+seq=1004 src=client dst=server proto=tcp event=data bytes=158 latency_ms=11
+seq=1005 src=server dst=client proto=tcp event=data bytes=642 latency_ms=13
+seq=1006 src=client dst=server proto=tcp event=fin latency_ms=8

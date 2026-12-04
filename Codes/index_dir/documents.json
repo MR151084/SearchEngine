@@ -1,0 +1,167 @@
+{
+    "docs/data/jsonl_streaming.md": {
+        "path": "docs/data/jsonl_streaming.md",
+        "total_tokens": 61,
+        "unique_tokens": 48
+    },
+    "docs/data/csv_edge_cases.log": {
+        "path": "docs/data/csv_edge_cases.log",
+        "total_tokens": 44,
+        "unique_tokens": 19
+    },
+    "docs/data/sensor_contract.txt": {
+        "path": "docs/data/sensor_contract.txt",
+        "total_tokens": 60,
+        "unique_tokens": 44
+    },
+    "docs/data/validation_rules.txt": {
+        "path": "docs/data/validation_rules.txt",
+        "total_tokens": 57,
+        "unique_tokens": 47
+    },
+    "docs/security/auth_audit.log": {
+        "path": "docs/security/auth_audit.log",
+        "total_tokens": 59,
+        "unique_tokens": 24
+    },
+    "docs/security/hash_checksum.txt": {
+        "path": "docs/security/hash_checksum.txt",
+        "total_tokens": 49,
+        "unique_tokens": 41
+    },
+    "docs/security/backup_policy.md": {
+        "path": "docs/security/backup_policy.md",
+        "total_tokens": 62,
+        "unique_tokens": 51
+    },
+    "docs/network/http_cache_notes.txt": {
+        "path": "docs/network/http_cache_notes.txt",
+        "total_tokens": 52,
+        "unique_tokens": 45
+    },
+    "docs/network/tcp_streams.txt": {
+        "path": "docs/network/tcp_streams.txt",
+        "total_tokens": 58,
+        "unique_tokens": 44
+    },
+    "docs/network/packet_trace.log": {
+        "path": "docs/network/packet_trace.log",
+        "total_tokens": 72,
+        "unique_tokens": 25
+    },
+    "docs/network/socket_timeout.md": {
+        "path": "docs/network/socket_timeout.md",
+        "total_tokens": 62,
+        "unique_tokens": 49
+    },
+    "docs/systems/process_monitoring.log": {
+        "path": "docs/systems/process_monitoring.log",
+        "total_tokens": 75,
+        "unique_tokens": 36
+    },
+    "docs/systems/boot_baseline.txt": {
+        "path": "docs/systems/boot_baseline.txt",
+        "total_tokens": 63,
+        "unique_tokens": 59
+    },
+    "docs/systems/package_update_notes.txt": {
+        "path": "docs/systems/package_update_notes.txt",
+        "total_tokens": 60,
+        "unique_tokens": 49
+    },
+    "docs/systems/permissions_case.md": {
+        "path": "docs/systems/permissions_case.md",
+        "total_tokens": 83,
+        "unique_tokens": 61
+    },
+    "docs/misc/search_engine_background.txt": {
+        "path": "docs/misc/search_engine_background.txt",
+        "total_tokens": 60,
+        "unique_tokens": 49
+    },
+    "docs/misc/course_faq.txt": {
+        "path": "docs/misc/course_faq.txt",
+        "total_tokens": 53,
+        "unique_tokens": 47
+    },
+    "docs/misc/ranking_examples.txt": {
+        "path": "docs/misc/ranking_examples.txt",
+        "total_tokens": 56,
+        "unique_tokens": 45
+    },
+    "docs/misc/project_guidance.md": {
+        "path": "docs/misc/project_guidance.md",
+        "total_tokens": 64,
+        "unique_tokens": 55
+    },
+    "docs/special/unicode_persian_note.md": {
+        "path": "docs/special/unicode_persian_note.md",
+        "total_tokens": 58,
+        "unique_tokens": 48
+    },
+    "docs/special/mixed_case_punctuation.txt": {
+        "path": "docs/special/mixed_case_punctuation.txt",
+        "total_tokens": 64,
+        "unique_tokens": 52
+    },
+    "docs/special/short_words.txt": {
+        "path": "docs/special/short_words.txt",
+        "total_tokens": 29,
+        "unique_tokens": 26
+    },
+    "docs/unix/regex_notes.txt": {
+        "path": "docs/unix/regex_notes.txt",
+        "total_tokens": 65,
+        "unique_tokens": 55
+    },
+    "docs/unix/log_pipeline.txt": {
+        "path": "docs/unix/log_pipeline.txt",
+        "total_tokens": 71,
+        "unique_tokens": 58
+    },
+    "docs/unix/failed_service.log": {
+        "path": "docs/unix/failed_service.log",
+        "total_tokens": 55,
+        "unique_tokens": 28
+    },
+    "docs/unix/awk_sed_grep.md": {
+        "path": "docs/unix/awk_sed_grep.md",
+        "total_tokens": 67,
+        "unique_tokens": 48
+    },
+    "docs/debugging/gcc_warnings.txt": {
+        "path": "docs/debugging/gcc_warnings.txt",
+        "total_tokens": 74,
+        "unique_tokens": 60
+    },
+    "docs/debugging/sanitizer_memory.txt": {
+        "path": "docs/debugging/sanitizer_memory.txt",
+        "total_tokens": 60,
+        "unique_tokens": 49
+    },
+    "docs/debugging/build_flags.log": {
+        "path": "docs/debugging/build_flags.log",
+        "total_tokens": 50,
+        "unique_tokens": 23
+    },
+    "docs/debugging/gdb_crash_notes.md": {
+        "path": "docs/debugging/gdb_crash_notes.md",
+        "total_tokens": 64,
+        "unique_tokens": 50
+    },
+    "docs/hardware/assembly_notes.txt": {
+        "path": "docs/hardware/assembly_notes.txt",
+        "total_tokens": 53,
+        "unique_tokens": 49
+    },
+    "docs/hardware/thermal_readings.log": {
+        "path": "docs/hardware/thermal_readings.log",
+        "total_tokens": 44,
+        "unique_tokens": 20
+    },
+    "docs/hardware/storage_latency.md": {
+        "path": "docs/hardware/storage_latency.md",
+        "total_tokens": 54,
+        "unique_tokens": 47
+    }
+}
